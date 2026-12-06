@@ -1,6 +1,6 @@
 ---
-// Hide the banner once the talk is over (end of Dec 4 in Vilnius).
-const expiresAt = new Date("2026-12-04T22:00:00Z");
+// Hide the banner once the talk is over (end of Jan 19 in Lehi, Utah).
+const expiresAt = new Date("2027-01-20T07:00:00Z");
 const show = new Date() < expiresAt;
 ---
 
@@ -8,20 +8,15 @@ const show = new Date() < expiresAt;
   show && (
     <div class="relative overflow-hidden bg-linear-to-r from-tokyo-purple via-tokyo-blue to-tokyo-cyan px-4 py-2.5 text-center text-sm font-semibold text-tokyo-bg">
       <span class="relative z-10">
-        Catch my next talk at{" "}
+        Catch my next talk at the{" "}
         <a
-          href="https://buildstuff.events/"
+          href="https://utahjs.com/special-events/"
           target="_blank"
           class="font-bold text-tokyo-bg underline decoration-2 underline-offset-2 hover:text-tokyo-bg/80"
         >
-          Build Stuff
+          UtahJS Special Event
         </a>{" "}
-        on December 4 in Vilnius, Lithuania!{" "}
-        Use code{" "}
-        <code class="whitespace-nowrap rounded bg-tokyo-bg/15 px-1.5 py-0.5 font-mono font-bold">
-          2026SPEAKER_20
-        </code>{" "}
-        for 20% off tickets.
+        on January 19 in Lehi, Utah!
       </span>
       <div class="absolute inset-0 -translate-x-full animate-shimmer bg-linear-to-r from-transparent via-white/25 to-transparent" />
     </div>
