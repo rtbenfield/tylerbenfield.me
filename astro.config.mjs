@@ -7,6 +7,7 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://tylerbenfield.dev",
   output: "server",
+  trailingSlash: "never",
   integrations: [sitemap()],
 
   vite: {
